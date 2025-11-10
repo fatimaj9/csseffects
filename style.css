@@ -1,0 +1,95 @@
+/*
+  CSS Effects Page - Coffee Theme
+  Description:
+  - This Image Uses a Smooth Zoom Animation to Simulate Warmth and Movement.
+  - The Button Uses a Glow Transition For an Interactive, Modern Feel.
+  - The Link Changes Color to #FFA500 When you Hovered to Match a Warm Coffee Tone.
+*/
+
+/* Base styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f3e5ab;
+  color: #4b2e05;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #4b2e05;
+  color: #fdf5e6;
+  padding: 20px 0;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+.effect-section {
+  background-color: #fff7e6;
+  margin: 40px auto;
+  padding: 25px;
+  width: 80%;
+  max-width: 700px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+/* === IMAGE ANIMATION EFFECT === */
+.animated-image {
+  width: 320px;
+  border-radius: 12px;
+  margin-top: 10px;
+  animation: coffeeZoom 5s infinite ease-in-out;
+}
+
+/* Comment: The image scales smoothly in and out like steam rising from coffee */
+@keyframes coffeeZoom {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+/* === BUTTON GLOW TRANSITION EFFECT === */
+.coffee-button {
+  background: linear-gradient(135deg, #6f4e37, #b67b4b);
+  color: #fff;
+  border: 2px solid #6f4e37;
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+/* Comment: Button glows and changes color smoothly when hovered */
+.coffee-button:hover {
+  background: linear-gradient(135deg, #b67b4b, #f3e5ab);
+  color: #4b2e05;
+  box-shadow: 0 0 20px #c2955e;
+  transform: scale(1.05);
+}
+
+.hover-link {
+  color: #4b2e05;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.hover-link:hover {
+  color: #FFA500;
+}
+
+footer {
+  background-color: #4b2e05;
+  color: #fdf5e6;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
